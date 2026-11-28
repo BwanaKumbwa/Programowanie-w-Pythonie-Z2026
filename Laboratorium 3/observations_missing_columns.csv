@@ -1,0 +1,3 @@
+observation_id,participant_id,group,stimulus,response,response_time_ms
+1,P001,control,word_01,yes,842
+2,P001,control,word_02,no,1105

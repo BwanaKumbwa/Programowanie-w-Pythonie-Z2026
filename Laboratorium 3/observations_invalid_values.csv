@@ -1,0 +1,9 @@
+observation_id,participant_id,group,stimulus,response,response_time_ms,correct
+1,P001,control,word_01,yes,842,true
+2,P001,control,word_02,no,1105,false
+3,P001,control,word_03,yes,910,true
+25,P009,control,word_01,yes,not-a-number,true
+26,P010,other,word_02,yes,812,true
+27,,control,word_03,no,920,false
+28,P011,experimental,word_01,yes,-10,true
+29,P012,experimental,word_02,yes,735,yes
